@@ -1,0 +1,3 @@
+git rm -r --cached antigravity-ide
+git commit -m "Stop tracking antigravity-ide"
+git rev-parse --show-toplevel
